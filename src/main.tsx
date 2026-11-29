@@ -3,7 +3,7 @@ import { ClerkProvider } from '@clerk/clerk-react'
 import App from './App.tsx'
 import './index.css'
 
-const PUBLISHABLE_KEY = 'pk_test_sua_chave_aqui';
+const PUBLISHABLE_KEY = 'pk_test_aWRlYWwtY2F0LTg4NzIuY2xlcmsuYWNjb3VudHMuZGV2JA';
 
 if (!PUBLISHABLE_KEY) {
   throw new Error("Missing Publishable Key")
